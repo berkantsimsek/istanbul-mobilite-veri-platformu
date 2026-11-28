@@ -46,7 +46,7 @@ DuckDB'de:
 .read oturumlar/03/hazirlik.sql
 ```
 
-Son satır `HAZIR: silver tablosu 16.779.679 satır, 421.347.288 yolculuk` yazar. Silver tablosu doğruysa dosya birkaç saniyede biter. Tablo yoksa ya da sayıları farklıysa dosya onu bronze tablosundan yeniden kurar ve bir dakika kadar sürer. Dosya ödev dosyalarına dokunmaz. Son satırda `EKSİK` ya da bir hata görürseniz o satırı sohbete kopyalıyorsunuz.
+Son satır `HAZIR: silver tablosu 16.779.679 satır, 421.347.288 yolculuk` yazar. Silver tablosu doğruysa dosya birkaç saniyede biter. Tablo yoksa ya da sayıları farklıysa dosya onu bronze tablosundan yeniden kurar ve bir dakika kadar sürer. Dosya ödev dosyalarına dokunmaz. DuckDB `Terminated` yazıp kapanırsa Codespace'in belleği dolmuştur: Codespace'i github.com/codespaces sayfasından durdurup tek sekmede açıyor ve hazırlık dosyasını yeniden çalıştırıyorsunuz. DuckDB'nin bellek sınırını değiştirmiyorsunuz; `make sql` sınırı her açılışta 2 GB yapar. Son satırda `EKSİK` ya da bir hata görürseniz o satırı sohbete kopyalıyorsunuz.
 
 ## Blok 1 | Tablolar Ve Anahtarlar
 
