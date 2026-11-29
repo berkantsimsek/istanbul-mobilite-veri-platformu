@@ -1,3 +1,4 @@
+
 # İstanbul Mobilite Veri Platformu | lab komutları
 # Her hedef, lab klasöründeki betiklerden birini çalıştırır.
 SHELL := /bin/bash
